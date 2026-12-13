@@ -2,7 +2,6 @@
 
 MSc candidate at Gebze Technical University (GTU), with a BSc in Molecular Biology and Genetics from Necmettin Erbakan University.
 
-I use Python to work with biological data: DNA sequences, gene lists and genetic variants.
 
 ## Current work
 - **Rare-disease variant prioritization** (INF112 / MBG624 course project, Group 16): ranks variants from a VCF by combining ClinVar evidence, gnomAD allele frequency, predicted consequence (Ensembl VEP) and HPO phenotype similarity into one weighted score.
